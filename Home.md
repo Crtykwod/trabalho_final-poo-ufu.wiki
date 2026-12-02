@@ -2,7 +2,7 @@
 
 # A Crônica da Masmorra
 
-**Trabalho final de Processo de Desenvolvimento de Software (PDS) · Grupo 5**
+**Trabalho final de Processo de Desenvolvimento de Software (PDS) · Grupo 5**<br>
 Profa. Fabíola S. F. Pereira · Bacharelado em Sistemas de Informação
 
 | Integrante | Papel |
